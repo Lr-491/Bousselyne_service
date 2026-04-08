@@ -1,139 +1,213 @@
 <!DOCTYPE html>
 <html lang="fr">
-
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Bousselyne & Services | Votre solution fiable en informatique</title>
-
-  <!-- Google Fonts -->
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&family=Open+Sans&display=swap" rel="stylesheet">
-
-  <!-- TailwindCSS -->
-  <link rel="stylesheet" href="./src/style/output.css" />
-
-  <style>
-    .hero-bg {
-      background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('./src/img/10.jpeg');
-      background-size: cover;
-      background-position: center;
-      height: 90vh;
-      display: flex;
-      align-items: center;
-      color: white;
-    }
-  </style>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles/styles.css">
 </head>
-
-<body class="bg-white text-[#0B1C3E] font-[Open Sans] overflow-x-hidden">
+<body>
 
   <!-- ===== NAVBAR ===== -->
-  <header class="fixed w-full z-50 bg-[#0B1C3E] text-white shadow-md">
-    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
-      <div class="flex items-center gap-3">
-        <img src="./src/img/logo.jpeg" alt="Logo Bousselyne" class="w-12 h-12 rounded-full">
-        <h1 class="text-2xl font-[Poppins] font-bold">Bousselyne & Services</h1>
+  <header>
+    <div class="nav-inner">
+      <div class="nav-brand">
+        <img src="./src/img/logo.jpeg" alt="Logo Bousselyne">
+        <span>Bousselyne & Services</span>
       </div>
-
-      <nav class="hidden md:flex space-x-8 text-sm font-medium">
-        <a href="#hero" class="hover:text-blue-300">Accueil</a>
-        <a href="#apropos" class="hover:text-blue-300">À propos</a>
-        <a href="#services" class="hover:text-blue-300">Services</a>
-        <a href="#realisations" class="hover:text-blue-300">Réalisations</a>
-        <a href="#contact" class="hover:text-blue-300">Contact</a>
-        <a href="./src/pages/connexion.html" class="hover:text-blue-300">Conexion</a>
+      <nav>
+        <a href="#hero">Accueil</a>
+        <a href="#apropos">À propos</a>
+        <a href="#services">Services</a>
+        <a href="#temoignages">Témoignages</a>
+        <a href="#contact">Contact</a>
+        <a href="./src/pages/connexion.html" class="nav-cta">Connexion</a>
       </nav>
-
-      <!-- Menu mobile -->
-      <button id="menu-toggle" class="md:hidden text-white text-2xl">☰</button>
+      <button class="burger" id="burger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
     </div>
-
-    <div id="mobile-menu" class="hidden bg-white text-[#0B1C3E] md:hidden flex flex-col space-y-4 px-6 py-4">
-      <a href="#hero" class="hover:text-blue-600">Accueil</a>
-      <a href="#apropos" class="hover:text-blue-600">À propos</a>
-      <a href="#services" class="hover:text-blue-600">Services</a>
-      <a href="#realisations" class="hover:text-blue-600">Réalisations</a>
-      <a href="#contact" class="hover:text-blue-600">Contact</a>
-      <a href="./src/pages/connexion.html" class="hover:text-blue-300">Conexion</a>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#hero">Accueil</a>
+      <a href="#apropos">À propos</a>
+      <a href="#services">Services</a>
+      <a href="#temoignages">Témoignages</a>
+      <a href="#contact">Contact</a>
+      <a href="./src/pages/connexion.html">Connexion</a>
     </div>
   </header>
 
   <!-- ===== HERO ===== -->
-  <section id="hero" class="hero-bg px-6 text-center md:text-left">
-    <div class="max-w-2xl mx-auto md:ml-20">
-      <h2 class="text-4xl md:text-5xl font-[Poppins] font-bold leading-tight mb-4">
-        Votre solution fiable en <span class="text-[#3C6EAA]">informatique</span> et maintenance
-      </h2>
-      <p class="text-gray-200 mb-6">
-        Découvrez nos services spécialisés en maintenance, conseil et accompagnement informatique, adaptés à vos
-        besoins.
-      </p>
-      <a href="#services" class="bg-[#0B1C3E] text-white px-6 py-3 rounded-lg hover:bg-[#3C6EAA] transition-all">
-        Découvrir nos services
-      </a>
+  <section id="hero">
+    <div class="container">
+      <div class="hero-content">
+        <span class="section-label">🇨🇬 Pointe-Noire, Congo</span>
+        <h2>Votre solution fiable en <em>informatique</em> & maintenance</h2>
+        <p>Des services spécialisés en maintenance, conseil et accompagnement informatique, adaptés à vos besoins — entreprises et particuliers.</p>
+        <div class="hero-btns">
+          <a href="#services" class="btn btn-primary">Découvrir nos services</a>
+          <a href="#contact" class="btn btn-outline">Nous contacter</a>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <strong>+200</strong>
+            <span>Clients satisfaits</span>
+          </div>
+          <div class="hero-stat">
+            <strong>5+</strong>
+            <span>Ans d'expérience</span>
+          </div>
+          <div class="hero-stat">
+            <strong>24h</strong>
+            <span>Support réactif</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <div class="hero-scroll-line"></div>
+      <span>Scroll</span>
     </div>
   </section>
 
   <!-- ===== À PROPOS ===== -->
-  <section id="apropos" class="bg-gray-50 py-20 px-6">
-    <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-12">
-      <img src="./src/img/7.jpeg" alt="Fondateur" class="w-72 h-72 rounded-xl object-cover shadow-lg">
-      <div class="max-w-lg">
-        <h3 class="text-3xl font-[Poppins] font-bold mb-4">À propos</h3>
-        <p class="text-gray-700 mb-3"><strong>Fondateur :</strong> Éloïm Orphy MAB's</p>
-        <p class="text-gray-600 mb-4 leading-relaxed">
-          BOUSSELYNE & SERVICES est une entreprise spécialisée en informatique et maintenance.
-          Notre mission est d’offrir des solutions fiables, modernes et adaptées à vos besoins.
-          Nous accompagnons entreprises et particuliers dans la mise en place, la gestion et l’optimisation de leurs
-          outils informatiques.
-        </p>
-        <a href="./src/pages/about.html" class="bg-[#0B1C3E] text-white px-6 py-2 rounded-lg hover:bg-[#3C6EAA] transition">
-          En savoir plus
-        </a>
+  <section id="apropos">
+    <div class="container">
+      <div class="apropos-inner">
+        <div class="apropos-img-wrap">
+          <img src="./src/img/7.jpeg" alt="Fondateur Éloïm Orphy MAB's">
+          <div class="apropos-badge">
+            <strong>5+</strong>
+            ans d'expertise
+          </div>
+        </div>
+        <div class="apropos-text">
+          <span class="section-label">À propos de nous</span>
+          <h3>Une expertise au service de votre réussite</h3>
+          <p class="founder">Fondateur : Éloïm Orphy MAB's</p>
+          <p>BOUSSELYNE & SERVICES est une entreprise spécialisée en informatique et maintenance. Notre mission est d'offrir des solutions fiables, modernes et adaptées à vos besoins. Nous accompagnons entreprises et particuliers dans la mise en place, la gestion et l'optimisation de leurs outils informatiques.</p>
+          <div class="apropos-features">
+            <div class="apropos-feature">
+              <div class="icon">✅</div>
+              Solutions personnalisées et adaptées
+            </div>
+            <div class="apropos-feature">
+              <div class="icon">🔧</div>
+              Techniciens qualifiés et expérimentés
+            </div>
+            <div class="apropos-feature">
+              <div class="icon">⚡</div>
+              Intervention rapide et efficace
+            </div>
+          </div>
+          <a href="./src/pages/about.html" class="btn btn-navy">En savoir plus</a>
+        </div>
       </div>
     </div>
   </section>
 
   <!-- ===== SERVICES ===== -->
-  <section id="services" class="py-20 bg-gray-50">
-    <div class="max-w-7xl mx-auto text-center px-6">
-      <h2 class="text-3xl font-[Poppins] font-bold mb-12">Nos Services</h2>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+  <section id="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Ce que nous faisons</span>
+        <h2>Nos Services</h2>
+        <p>Des solutions informatiques complètes pour répondre à tous vos besoins techniques.</p>
+      </div>
+      <div class="services-grid">
 
-        <!-- Service -->
-        <div class="bg-white rounded-xl shadow-md hover:shadow-xl transition overflow-hidden">
-          <img src="./src/img/2.jpeg"
-            class="w-full h-40 object-cover">
-          <div class="p-6">
-            <h4 class="font-bold text-lg mb-2 text-[#0B1C3E]">Maintenance informatique</h4>
-            <p class="text-sm text-gray-600">Réparation, nettoyage, optimisation et installation software/hardware.</p>
+        <div class="card">
+          <div class="card-img-wrap">
+            <img src="./src/img/2.jpeg" alt="Maintenance informatique" class="card-img">
+          </div>
+          <div class="card-body">
+            <div class="card-icon">🖥️</div>
+            <h4>Maintenance informatique</h4>
+            <p>Réparation, nettoyage, optimisation et installation software/hardware pour vos équipements.</p>
           </div>
         </div>
 
-        <div class="bg-white rounded-xl shadow-md hover:shadow-xl transition overflow-hidden">
-          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80"
-            class="w-full h-40 object-cover">
-          <div class="p-6">
-            <h4 class="font-bold text-lg mb-2 text-[#0B1C3E]">Conseil & accompagnement</h4>
-            <p class="text-sm text-gray-600">Audit, diagnostic et recommandations techniques personnalisées.</p>
+        <div class="card">
+          <div class="card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80" alt="Conseil" class="card-img">
+          </div>
+          <div class="card-body">
+            <div class="card-icon">💡</div>
+            <h4>Conseil & accompagnement</h4>
+            <p>Audit, diagnostic et recommandations techniques personnalisées pour optimiser votre infrastructure.</p>
           </div>
         </div>
 
-        <div class="bg-white rounded-xl shadow-md hover:shadow-xl transition overflow-hidden">
-          <img src="https://images.unsplash.com/photo-1611599539398-9d3a7e3c204c?auto=format&fit=crop&w=800&q=80"
-            class="w-full h-40 object-cover">
-          <div class="p-6">
-            <h4 class="font-bold text-lg mb-2 text-[#0B1C3E]">Installation de caméras</h4>
-            <p class="text-sm text-gray-600">Mise en place de systèmes de vidéosurveillance modernes.</p>
+        <div class="card">
+          <div class="card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1611599539398-9d3a7e3c204c?auto=format&fit=crop&w=800&q=80" alt="Caméras" class="card-img">
+          </div>
+          <div class="card-body">
+            <div class="card-icon">📷</div>
+            <h4>Installation de caméras</h4>
+            <p>Mise en place de systèmes de vidéosurveillance modernes pour sécuriser vos locaux.</p>
           </div>
         </div>
 
-        <div class="bg-white rounded-xl shadow-md hover:shadow-xl transition overflow-hidden">
-          <img src="./src/img/8.jpeg"
-            class="w-full h-40 object-cover">
-          <div class="p-6">
-            <h4 class="font-bold text-lg mb-2 text-[#0B1C3E]">Mise à disposition de personnel</h4>
-            <p class="text-sm text-gray-600">Techniciens qualifiés pour vos besoins spécifiques.</p>
+        <div class="card">
+          <div class="card-img-wrap">
+            <img src="./src/img/8.jpeg" alt="Personnel" class="card-img">
+          </div>
+          <div class="card-body">
+            <div class="card-icon">👥</div>
+            <h4>Mise à disposition de personnel</h4>
+            <p>Techniciens qualifiés pour vos besoins spécifiques, disponibles selon vos horaires.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TÉMOIGNAGES ===== -->
+  <section id="temoignages">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Ils nous font confiance</span>
+        <h2>Témoignages clients</h2>
+        <p>Ce que nos clients disent de nous après leur expérience.</p>
+      </div>
+      <div class="temoignages-grid">
+
+        <div class="temoignage-card">
+          <div class="stars">★★★★★</div>
+          <p>Service impeccable ! Mon ordinateur a été réparé en moins de 24h. Je recommande vivement Bousselyne & Services à toute la communauté.</p>
+          <div class="temoignage-author">
+            <div class="author-avatar">JM</div>
+            <div>
+              <div class="author-name">Jean-Michel K.</div>
+              <div class="author-role">Chef d'entreprise, Pointe-Noire</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="temoignage-card">
+          <div class="stars">★★★★★</div>
+          <p>Installation des caméras de surveillance très professionnelle. L'équipe est ponctuelle et les résultats sont excellents. Très satisfait !</p>
+          <div class="temoignage-author">
+            <div class="author-avatar">AC</div>
+            <div>
+              <div class="author-name">Adèle C.</div>
+              <div class="author-role">Directrice, Cabinet médical</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="temoignage-card">
+          <div class="stars">★★★★☆</div>
+          <p>Très bon accompagnement pour la mise en place de notre réseau informatique. Conseils pertinents et tarifs raisonnables pour la région.</p>
+          <div class="temoignage-author">
+            <div class="author-avatar">PB</div>
+            <div>
+              <div class="author-name">Patrick B.</div>
+              <div class="author-role">Gérant, PME locale</div>
+            </div>
           </div>
         </div>
 
@@ -142,79 +216,143 @@
   </section>
 
   <!-- ===== CONTACT ===== -->
-  <section id="contact" class="bg-[#0B1C3E] text-white py-16 px-6 text-center">
-    <h3 class="text-3xl font-[Poppins] font-bold mb-6">Contactez-nous</h3>
-    <div class="grid grid-cols-2 md:grid-cols-2 items-center mx-8">
-      <div class="max-w-4xl mx-auto">
-        <p class="mb-3">📞 05 201 19 62 / 06 928 26 17</p>
-        <p class="mb-3">📧 <a href="mailto:orphymika19@gmail.com"
-            class="underline hover:text-blue-300">orphymika19@gmail.com</a></p>
-        <p>📍 Mvoumvou, Pointe-Noire</p>
-      </div>
-      <div class="">
-        <form id="contactForm" class="space-y-4">
-          <input type="text" id="name" placeholder="Votre nom *" class="w-full border rounded-md px-4 py-2" required>
-          <input type="email" id="email" placeholder="Votre email *" class="w-full border rounded-md px-4 py-2" required>
-          <input type="text" id="subject" placeholder="Sujet *" class="w-full border rounded-md px-4 py-2" required>
-          <textarea id="message" placeholder="Votre message *" class="w-full border rounded-md px-4 py-2" required></textarea>
-      
-          <button type="submit" class="w-full hover:bg-[#102f6e] text-white py-3 rounded-lg font-semibold bg-[#3C6EAA] cursor-pointer">
-            Envoyer
-          </button>
-          <p id="responseMsg" class="text-center text-sm mt-2"></p>
-        </form>
+  <section id="contact">
+    <div class="container">
+      <div class="contact-inner">
+
+        <div class="contact-info">
+          <span class="section-label">Parlons-nous</span>
+          <h3>Contactez-nous</h3>
+          <p>Vous avez un projet ou une question ? Nous sommes disponibles pour vous répondre rapidement.</p>
+          <div class="contact-items">
+            <div class="contact-item">
+              <div class="contact-item-icon">📞</div>
+              <div class="contact-item-text">
+                <strong>Téléphone</strong>
+                <span>05 201 19 62 / 06 928 26 17</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item-icon">📧</div>
+              <div class="contact-item-text">
+                <strong>Email</strong>
+                <a href="mailto:orphymika19@gmail.com">orphymika19@gmail.com</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item-icon">📍</div>
+              <div class="contact-item-text">
+                <strong>Adresse</strong>
+                <span>Mvoumvou, Pointe-Noire, Congo</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item-icon">🕐</div>
+              <div class="contact-item-text">
+                <strong>Horaires</strong>
+                <span>Lun – Sam : 8h – 18h</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form">
+          <h4>Envoyez-nous un message</h4>
+          <form id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Nom complet *</label>
+                <input type="text" id="name" placeholder="Jean Dupont" required>
+              </div>
+              <div class="form-group">
+                <label for="email">Email *</label>
+                <input type="email" id="email" placeholder="jean@email.com" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="subject">Sujet *</label>
+              <input type="text" id="subject" placeholder="Objet de votre message" required>
+            </div>
+            <div class="form-group">
+              <label for="message">Message *</label>
+              <textarea id="message" placeholder="Décrivez votre besoin..." required></textarea>
+            </div>
+            <button type="submit" class="form-submit">Envoyer le message →</button>
+            <p id="responseMsg"></p>
+          </form>
+        </div>
+
       </div>
     </div>
   </section>
 
   <!-- ===== FOOTER ===== -->
-  <footer class="bg-gray-900 text-gray-400 py-10 text-center">
-    <p class="text-sm">© 2025 Bousselyne & Services — Tous droits réservés.</p>
-    <p class="text-xs mt-2">Conçu par <strong>Lawal-Rafiou</strong> — Développeur web freelance.</p>
+  <footer>
+    <div class="footer-logo">Bousselyne & Services</div>
+    <div class="footer-links">
+      <a href="#hero">Accueil</a>
+      <a href="#apropos">À propos</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="footer-divider"></div>
+    <p>© 2025 Bousselyne & Services — Tous droits réservés.</p>
+    <p>Conçu par <strong>Lawal-Rafiou</strong> — Développeur web freelance.</p>
   </footer>
 
-  <!-- Script Menu Mobile -->
+  <!-- Scroll to top -->
+  <button id="scrollTop" aria-label="Retour en haut">↑</button>
+
+  <!-- ===== SCRIPTS ===== -->
+   <script src="./js/index.js"></script>
   <script>
-    const menuToggle = document.getElementById('menu-toggle');
-    const mobileMenu = document.getElementById('mobile-menu');
-    menuToggle.addEventListener('click', () => {
-      mobileMenu.classList.toggle('hidden');
-    });
 
-    document.getElementById("contactForm").addEventListener("submit", async (e) => {
-              e.preventDefault();
+    // --- Formulaire de contact ---
+    document.getElementById('contactForm').addEventListener('submit', async (e) => {
+      e.preventDefault();
 
-            const name = document.getElementById("name").value;
-            const email = document.getElementById("email").value;
-            const subject = document.getElementById("subject").value;
-            const message = document.getElementById("message").value;
-            const responseMsg = document.getElementById("responseMsg");
+      const name    = document.getElementById('name').value.trim();
+      const email   = document.getElementById('email').value.trim();
+      const subject = document.getElementById('subject').value.trim();
+      const message = document.getElementById('message').value.trim();
+      const resp    = document.getElementById('responseMsg');
+      const btn     = e.target.querySelector('.form-submit');
 
-            responseMsg.textContent = "Envoi en cours...";
-            responseMsg.className = "text-blue-600";
+      if (!name || !email || !subject || !message) {
+        resp.textContent = ' Veuillez remplir tous les champs.';
+        resp.className = 'msg-error';
+        return;
+      }
 
-            try {
-          const res = await fetch("http://localhost:5000/api/send-mail", {
-              method: "POST",
-            headers: {"Content-Type": "application/json" },
-            body: JSON.stringify({name, email, subject, message}),
-          });
-            const data = await res.json();
+      resp.textContent = 'Envoi en cours...';
+      resp.className = 'msg-loading';
+      btn.disabled = true;
+      btn.textContent = 'Envoi...';
 
-            if (data.success) {
-              responseMsg.textContent = "✅ Message envoyé avec succès !";
-            responseMsg.className = "text-green-600";
-            e.target.reset();
-          } else {
-              responseMsg.textContent = "❌ " + data.message;
-            responseMsg.className = "text-red-600";
-          }
-        } catch (err) {
-              responseMsg.textContent = "🚨 Erreur de connexion au serveur.";
-            responseMsg.className = "text-red-600";
+      try {
+        const res  = await fetch('http://localhost:5000/api/send-mail', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ name, email, subject, message }),
+        });
+        const data = await res.json();
+
+        if (data.success) {
+          resp.textContent = '✅ Message envoyé avec succès !';
+          resp.className = 'msg-success';
+          e.target.reset();
+        } else {
+          resp.textContent = '❌ ' + data.message;
+          resp.className = 'msg-error';
         }
-      });
+      } catch {
+        resp.textContent = '🚨 Erreur de connexion au serveur.';
+        resp.className = 'msg-error';
+      } finally {
+        btn.disabled = false;
+        btn.textContent = 'Envoyer le message →';
+      }
+    });
   </script>
 </body>
-
 </html>
